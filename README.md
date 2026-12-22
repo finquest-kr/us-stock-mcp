@@ -76,7 +76,7 @@ Counted on December 22, 2026: revenue for 4,837 companies, prices for 5,515 stoc
 
 Free cash flow is operating cash flow minus capex, so stock-based pay is not deducted. Net cash and debt are not adjusted for.
 
-Not in the data: intraday quotes, analyst estimates, insider trades, 13F holdings, sector comparisons. Prices are cross-checked across several market data sources and are not an official exchange feed.
+Not in the data: intraday quotes, analyst estimates, insider trades, 13F holdings, sector comparisons. Prices are daily closes, not an official exchange feed.
 
 ## This repository
 
