@@ -1,4 +1,4 @@
-# 도구 목록 (9개)
+# 도구 목록 (10개)
 
 미국판 서버(`https://mcp.finquest.space/public/us/mcp`)의 `tools/list` 응답에서 그대로 만든 목록입니다 (2026-12-22 기준).
 
@@ -75,6 +75,15 @@ SEC 공시 목록과 원문 링크. 접수일 내림차순으로 양식·보고 
 |---|---|---|
 | `stock` | 예 | 티커 (예: 'AMD', 'BRK.B') |
 | `years` |  | 밴드 기간 (기본 5년, 2~11년) |
+
+## `compare` — 종목 비교
+
+미국 종목 여러 개 나란히 비교 — 시가총액·PER·PBR·PSR·EV/EBITDA·배당수익률·ROE·영업이익률·부채비율·분기 매출/영업이익 증감·1년 수익률. columns 로 screen 의 칸 지정 가능. EN: compare US stocks side by side.
+
+| 입력 | 필수 | 설명 |
+|---|---|---|
+| `stocks` | 예 | 티커 2~12개 (예: ['NVDA','AMD','AVGO']) |
+| `columns` |  | screen 칸 이름 |
 
 ## `price` — 주가 흐름
 

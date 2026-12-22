@@ -54,11 +54,12 @@ A hosted MCP server over Streamable HTTP, free, with no login. In Claude or Chat
 claude mcp add --transport http finquest-us https://mcp.finquest.space/public/us/mcp
 ```
 
-It has 9 tools, listed with their inputs in [`docs/tools.md`](docs/tools.md):
+It has 10 tools, listed with their inputs in [`docs/tools.md`](docs/tools.md):
 
 - **Financial statements** as reported in 10-K and 10-Q filings (20-F and 6-K for foreign issuers), annual and standalone quarters
 - **Revenue by segment, product and region, and major customers**, from the XBRL tables in each filing, next to a year earlier
 - **Valuation**: P/E, P/B, P/S, EV/EBITDA, and where today sits in the multi-year range
+- **Side-by-side comparison** of 2 to 12 stocks
 - **Daily closing prices since 2010**, split-adjusted returns, dividends and splits
 - **ETF net assets and holdings** from SEC N-PORT
 - **SEC filing list** with links to the original documents
