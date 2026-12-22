@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "space.finquest/us-stock-mcp",
+  "description": "US stock & ETF MCP: SEC filings, financials, segments, valuation, dividends, prices. No API key",
+  "title": "FinQuest US Stock MCP — SEC filings, financials, ETF (미국 주식)",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/finquest-kr/us-stock-mcp",
+  "repository": {
+    "url": "https://github.com/finquest-kr/us-stock-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://mcp.finquest.space/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.finquest.space/public/us/mcp"
+    }
+  ]
+}
