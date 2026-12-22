@@ -1,0 +1,11 @@
+{
+  "name": "finquest",
+  "owner": { "name": "FinQuest", "url": "https://github.com/finquest-kr" },
+  "plugins": [
+    {
+      "name": "us-stock",
+      "source": "./",
+      "description": "US stock data from SEC filings (MCP server, no API key) and a skill that works out what growth a share price already assumes."
+    }
+  ]
+}

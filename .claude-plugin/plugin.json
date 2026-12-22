@@ -1,0 +1,13 @@
+{
+  "name": "us-stock",
+  "version": "1.0.0",
+  "description": "US stock data from SEC filings (MCP server, no API key) and a skill that works out what growth a share price already assumes.",
+  "author": { "name": "FinQuest", "url": "https://github.com/finquest-kr" },
+  "homepage": "https://github.com/finquest-kr/us-stock-mcp",
+  "repository": "https://github.com/finquest-kr/us-stock-mcp",
+  "license": "MIT",
+  "keywords": ["stocks", "sec-edgar", "valuation", "reverse-dcf", "미국주식"],
+  "mcpServers": {
+    "finquest-us": { "type": "http", "url": "https://mcp.finquest.space/public/us/mcp" }
+  }
+}

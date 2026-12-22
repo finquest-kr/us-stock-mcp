@@ -1,0 +1,14 @@
+{
+  "name": "@finquest/us-stock",
+  "version": "1.0.0",
+  "description": "What growth is a US stock's price already assuming? Reverse DCF from SEC filings, no API key.",
+  "type": "module",
+  "bin": { "priced-in": "skills/whats-priced-in/scripts/priced-in.mjs" },
+  "files": ["skills"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "repository": { "type": "git", "url": "git+https://github.com/finquest-kr/us-stock-mcp.git" },
+  "homepage": "https://github.com/finquest-kr/us-stock-mcp",
+  "keywords": ["mcp", "stocks", "sec-edgar", "reverse-dcf", "valuation", "claude"],
+  "license": "MIT"
+}
