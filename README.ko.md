@@ -1,21 +1,14 @@
 # US Stock MCP Server — FinQuest 미국 주식 MCP
 
-**미국 주식의 재무·사업부 매출·밸류에이션을 SEC 공시 값으로 답하는 MCP 서버.**
-API 키·설치·로그인 없이 주소 하나로 Claude·ChatGPT·Claude Code·Cursor 에 연결합니다.
-
-```
-https://mcp.finquest.space/public/us/mcp
-```
-
-공식 MCP 레지스트리 `space.finquest/us-stock-mcp` · [한국 주식판](https://github.com/finquest-kr/korea-stock-mcp) · [웹 서비스](https://finquest.space/)
-
-[English](README.md)
+[English](README.md) · [MCP 서버 주소](#mcp-서버-주소)
 
 ## 지금 주가는 몇 % 성장을 전제로 하나
 
 ```
-npx github:finquest-kr/us-stock-mcp NVDA AAPL TSLA
+npx github:finquest-kr/us-stock-mcp NVDA AAPL MSFT GOOGL TSLA PLTR
 ```
+
+![엔비디아·애플·마이크로소프트·알파벳·테슬라·팔란티어의 시가총액과 주가에 반영된 성장률을 계산한 터미널 화면](docs/demo.gif)
 
 2026년 12월 18일 종가로 돌리면, 앞으로 10년 동안 잉여현금흐름이 해마다 엔비디아는 8.9%, 애플은 15.1%, 테슬라는 52.3% 늘어야 지금 시가총액이 나옵니다(요구수익률 10%, 그 뒤 성장률 3%). 지난 3년 매출은 해마다 100.0%, 7.7%, 5.2% 늘었습니다.
 
@@ -25,6 +18,17 @@ Node 20 이상이면 되고 키는 필요 없습니다. Claude Code 에서는 �
 /plugin marketplace add finquest-kr/us-stock-mcp
 /plugin install us-stock@finquest
 ```
+
+## MCP 서버 주소
+
+**미국 주식의 재무·사업부 매출·밸류에이션을 SEC 공시 값으로 답하는 MCP 서버.**
+API 키·설치·로그인 없이 주소 하나로 Claude·ChatGPT·Claude Code·Cursor 에 연결합니다.
+
+```
+https://mcp.finquest.space/public/us/mcp
+```
+
+공식 MCP 레지스트리 `space.finquest/us-stock-mcp` · [한국 주식판](https://github.com/finquest-kr/korea-stock-mcp) · [웹 서비스](https://finquest.space/)
 
 ## 무엇을 볼 수 있나
 

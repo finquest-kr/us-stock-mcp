@@ -6,20 +6,22 @@ One command, any US stock, no API key:
 npx github:finquest-kr/us-stock-mcp NVDA AAPL MSFT GOOGL TSLA PLTR
 ```
 
-| | Market cap | FCF, last 4 quarters | Growth priced in | Revenue growth, last 3 years |
+![Terminal output for NVDA, AAPL, MSFT, GOOGL, TSLA and PLTR: market cap, free cash flow, and the yearly growth each price assumes](docs/demo.gif)
+
+Closing prices of December 18, 2026. "Priced in (FCF)" is how fast free cash flow has to grow every year for ten years to justify today's market cap, at a 10% required return and 3% growth after that.
+
+[한국어](README.ko.md)
+
+## Reading the table
+
+| | Market cap | FCF, last 4 quarters | Priced in (FCF) | Revenue growth, last 3 years |
 |---|---:|---:|---:|---:|
 | NVDA | $3.39T | $148.7B | **8.9% a year** | 100.0% a year |
 | AAPL | $4.91T | $136.1B | **15.1% a year** | 7.7% a year |
 | MSFT | $3.36T | $59.9B | **21.1% a year** | 16.1% a year |
 | GOOGL | $3.45T | $19.8B | **37.2% a year** | 12.5% a year |
 | TSLA | $1.55T | $3.3B | **52.3% a year** | 5.2% a year |
-| PLTR | $471.2B | $4.1B | **31.3% a year** | 32.9% a year |
-
-Closing prices of December 18, 2026. "Growth priced in" is how fast free cash flow has to grow every year for ten years to justify today's market cap, at a 10% required return and 3% growth after that.
-
-[한국어](README.ko.md)
-
-## Reading the table
+| PLTR | $492.2B | $4.1B | **31.9% a year** | 32.9% a year |
 
 Alphabet looks extreme because it is spending: $160B of capex in four quarters left $19.8B of free cash flow. On net income, the same price needs only 2.9% a year. The command prints both columns, and a wide gap between them is usually the first thing worth looking into.
 
