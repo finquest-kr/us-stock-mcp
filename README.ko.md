@@ -1,5 +1,7 @@
 # US Stock MCP Server — FinQuest 미국 주식 MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-finquest-kr-us-stock-mcp-91b0dc0a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-finquest-kr-us-stock-mcp-91b0dc0a)
+
 [English](README.md) · [MCP 서버 주소](#mcp-서버-주소)
 
 ## 지금 주가는 몇 % 성장을 전제로 하나

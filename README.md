@@ -1,5 +1,7 @@
 # What growth is a stock's price already assuming?
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-finquest-kr-us-stock-mcp-91b0dc0a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-finquest-kr-us-stock-mcp-91b0dc0a)
+
 One command, any US stock, no API key:
 
 ```
