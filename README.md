@@ -1,4 +1,12 @@
-# What growth is a stock's price already assuming?
+# US Stock MCP Server — SEC filings, financials, valuation and ETF fees
+
+A free hosted MCP server that gives Claude, ChatGPT and Cursor US stock data from SEC EDGAR: financial statements, segment revenue, valuation, a stock screener, dividends, and expense ratios for about 5,800 ETFs. One URL, no API key, no login.
+
+```
+https://mcp.finquest.space/public/us/mcp
+```
+
+## What growth is a stock's price already assuming?
 
 One command, any US stock, no API key:
 
@@ -56,14 +64,15 @@ A hosted MCP server over Streamable HTTP, free, with no login. In Claude or Chat
 claude mcp add --transport http finquest-us https://mcp.finquest.space/public/us/mcp
 ```
 
-It has 10 tools, listed with their inputs in [`docs/tools.md`](docs/tools.md):
+It has 12 tools, listed with their inputs in [`docs/tools.md`](docs/tools.md):
 
 - **Financial statements** as reported in 10-K and 10-Q filings (20-F and 6-K for foreign issuers), annual and standalone quarters
 - **Revenue by segment, product and region, and major customers**, from the XBRL tables in each filing, next to a year earlier
 - **Valuation**: P/E, P/B, P/S, EV/EBITDA, and where today sits in the multi-year range
 - **Side-by-side comparison** of 2 to 12 stocks
 - **Daily closing prices since 2010**, split-adjusted returns, dividends and splits
-- **ETF net assets and holdings** from SEC N-PORT
+- **ETF expense ratios** from prospectuses, cheapest first, plus net assets and holdings from SEC N-PORT
+- **Stock screener and rankings** by valuation, growth, dividend yield or buybacks, and sector comparison
 - **SEC filing list** with links to the original documents
 
 Tool results are written in Korean. Your assistant answers in whatever language you ask in, and the command above prints English.
@@ -79,7 +88,7 @@ Counted on December 22, 2026: revenue for 4,837 companies, prices for 5,515 stoc
 
 Free cash flow is operating cash flow minus capex, so stock-based pay is not deducted. Net cash and debt are not adjusted for.
 
-Not in the data: intraday quotes, analyst estimates, insider trades, 13F holdings, sector comparisons. Prices are daily closes, not an official exchange feed.
+Not in the data: intraday quotes, analyst estimates, insider trades, 13F holdings. Prices are daily closes, not an official exchange feed.
 
 ## This repository
 

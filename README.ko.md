@@ -1,4 +1,10 @@
-# US Stock MCP Server — FinQuest 미국 주식 MCP
+# 미국 주식 MCP 서버 — US Stock MCP Server (FinQuest)
+
+미국 상장 주식과 ETF 의 SEC 공시, 재무제표, 부문 매출, 밸류에이션, ETF 수수료를 주소 하나로 Claude·ChatGPT·Cursor 에 연결하는 미국 주식 MCP 서버입니다. 인증키, 설치, 로그인이 필요 없습니다.
+
+```
+https://mcp.finquest.space/public/us/mcp
+```
 
 [English](README.md) · [MCP 서버 주소](#mcp-서버-주소)
 
@@ -36,7 +42,8 @@ https://mcp.finquest.space/public/us/mcp
 - **사업 구성** — 부문·제품·지역별 매출과 주요 고객 비중을 공시 XBRL 표 그대로, 1년 전 같은 기간과 나란히.
 - **밸류에이션** — PER·PBR·PSR·EV/EBITDA 와 최근 몇 년 PER·PBR 범위에서 지금이 어디쯤인지. 계산할 수 없는 값은 비워 두고 까닭을 적습니다.
 - **주가·배당·분할** — 2010년 이후 일별 종가, 분할을 맞춘 수익률, 배당락일과 주당 금액.
-- **ETF** — 순자산과 보유 종목(SEC N-PORT).
+- **ETF** — 투자설명서에 적힌 연간 수수료(약 5,800개, 낮은 순), 순자산과 보유 종목(SEC N-PORT).
+- **조건 검색·업종 비교** — PER·매출 성장·배당수익률·자사주 매입으로 종목 고르기, 업종별 수익률과 실적.
 - **공시 목록** — 접수일·양식·정정 여부와 SEC 원문 링크.
 
 2026년 12월 22일에 센 수록 범위: 매출이 있는 회사 4,837곳, 시세가 있는 주식 5,515개·ETF 5,747개, 보유 종목까지 있는 ETF 약 450개.
@@ -79,7 +86,7 @@ https://mcp.finquest.space/public/us/mcp
 - QQQ 상위 보유 종목
 - 테슬라 10-K 원문 링크
 
-## 도구 (10개)
+## 도구 (12개)
 
 | 도구 | 하는 일 |
 |---|---|
@@ -90,8 +97,10 @@ https://mcp.finquest.space/public/us/mcp
 | `valuation` | 밸류에이션 지표와 PER·PBR 범위 |
 | `compare` | 종목 2~12개를 나란히 비교 |
 | `price` | 일별 종가와 기간 수익률 |
+| `screen` | 조건으로 종목 고르기, 지표 순위 |
+| `sectors` | 업종별 수익률·밸류에이션·실적 비교 |
 | `shareholders` | 배당과 주식 분할 이력 |
-| `etf` | ETF 순자산과 보유 종목 |
+| `etf` | ETF 수수료·순자산·보유 종목 |
 | `filing` | SEC 공시 목록과 원문 링크 |
 
 입력값까지 적은 목록은 [`docs/tools.md`](docs/tools.md) 에 있습니다.
@@ -101,7 +110,7 @@ https://mcp.finquest.space/public/us/mcp
 - 재무·사업 구성·공시: SEC EDGAR. ETF 보유 종목: SEC N-PORT(분기마다 공개, 약 60일 늦음).
 - 주가: 일별 종가. 거래소 공식 자료는 아닙니다.
 - 금액은 회사가 보고한 통화 그대로이고 원화로 바꾸지 않습니다.
-- 없는 것: 장중 시세, 애널리스트 추정치, 내부자 거래, 기관 보유(13F), 업종 비교.
+- 없는 것: 장중 시세, 애널리스트 추정치, 내부자 거래, 기관 보유(13F).
 
 ## 이 저장소
 
